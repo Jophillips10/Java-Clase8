@@ -58,7 +58,6 @@ public class TareaTest {
         assertThrows(IllegalArgumentException.class, () -> cal.prioridad("Incidente", -1, false));
     }
 
-
     // prueba del metodo nivel
 
     @Test
