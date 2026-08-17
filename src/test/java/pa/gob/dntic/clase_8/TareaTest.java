@@ -48,6 +48,12 @@ public class TareaTest {
     }
 
     @Test
+    void casoCritico() throws Exception {
+        int resp = cal.prioridad("Cambio",1,true);
+        assertEquals(5,resp);
+    }
+
+    @Test
     void Test_Calculadora_Prioridad_Lambda() throws Exception {
         assertThrows(IllegalArgumentException.class, () -> cal.prioridad("Incidente", -1, false));
     }
@@ -84,5 +90,8 @@ public class TareaTest {
         String nivel = cal.nivel(1);
         assertEquals("Baja",nivel);
     }
+
+
+
 
 }
